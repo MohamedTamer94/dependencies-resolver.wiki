@@ -1,5 +1,5 @@
 ## Building
-To build the sources ( the core & cli packages ), please follow this steps:
+To build the sources ( the core, cli, and gui modules ), please follow this steps:
 1- Clone the source from github, by running the following command in gitbash
 ```
 $ git clone https://github.com/MohamedTamer94/dependencies-resolver.git
