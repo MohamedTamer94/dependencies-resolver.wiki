@@ -7,7 +7,7 @@ SDKMAN provides an easy to use command line app to install and switch between di
 
 This is the steps to install and run it on your device.
 
-1- (If you are on mac or linux, skip this step), if you are on windows, you will need to use git bash for the installation, gitbash supports all the commands required by sdkman, except for the `zip` command, you can download it from [here](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-bin.zip/download?use_mirror=netix), after it downloads, extract the zip file and save it to the directory you prefer, and add the path to the `bin` file extracted in that directory to the `PATH` variable, for example: `C:\zip\bin`.
+1- (If you are on mac or linux, skip this step), if you are on windows, you will need to use git bash for the installation, gitbash supports all the commands required by sdkman, except for the `zip` command, you can download it from [here](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-bin.zip/download?use_mirror=netix), after it downloads, extract the zip file and save it to the directory you prefer, and add the path to the `bin` file extracted in that directory to the `PATH` variable, for example: `C:\zip\bin`. Use `which zip` to verify the installation.
 
 2- To install SDKMAN itself, you just need to run the following commands:
 ```
